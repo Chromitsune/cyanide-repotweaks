@@ -1,0 +1,14 @@
+{
+  "repoName": "Chromitsune Tweaks",
+  "author": "Chromitsune",
+  "tweaks": [
+    {
+      "id": "com.chromitsune.placeholder",
+      "name": "Placeholder",
+      "author": "Chromitsune",
+      "description": "Empty starter script.",
+      "version": "1.0.0",
+      "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/placeholder.js"
+    }
+  ]
+}
