@@ -5,11 +5,11 @@
     {
       "id": "local.tailsclock",
       "name": "TailsClock",
-      "version": "1.1",
-      "description": "Four Tails sprites cover the Lock Screen time. Adjust the date clearance to fit your clock.",
+      "version": "1.2",
+      "description": "Four different Tails poses holding level hour and minute cards on the Lock Screen.",
       "section": "Lock Screen",
-      "file": "packages/local.tailsclock-1.1.json",
-      "sha256": "595533320e9e959737056834c199dcb48f7a233ef3a082d421a5e07e85a9fc10",
+      "file": "packages/local.tailsclock-1.2.json",
+      "sha256": "68d502f3ff04d8cf53e3b1b75c335c855397d25c390e4137651261426feaaab8",
       "icon": "icons/local.tailsclock.png"
     }
   ]
