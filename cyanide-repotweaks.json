@@ -14,8 +14,8 @@
       "id": "local.tailsclock",
       "name": "TailsClock",
       "author": "Chromitsune",
-      "description": "Four Tails sprites with hour and minute cards. Leave space above your icons.",
-      "version": "1.0",
+      "description": "Four Tails sprites cover the Lock Screen time. Adjust the date clearance to fit your clock.",
+      "version": "1.1",
       "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/TailsClock.js"
     }
   ]
