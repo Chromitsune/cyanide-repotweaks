@@ -9,6 +9,14 @@
       "description": "Empty starter script.",
       "version": "1.0.0",
       "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/placeholder.js"
+    },
+    {
+      "id": "local.tailsclock",
+      "name": "TailsClock",
+      "author": "Chromitsune",
+      "description": "Four Tails sprites with hour and minute cards. Leave space above your icons.",
+      "version": "1.0",
+      "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/TailsClock.js"
     }
   ]
 }

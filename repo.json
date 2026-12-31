@@ -1,0 +1,16 @@
+{
+  "name": "Chromitsune Tweaks",
+  "description": "Four little timekeepers.",
+  "packages": [
+    {
+      "id": "local.tailsclock",
+      "name": "TailsClock",
+      "version": "1.0",
+      "description": "Four Tails sprites with hour and minute cards. Leave space above your icons.",
+      "section": "Home Screen",
+      "file": "packages/local.tailsclock-1.0.json",
+      "sha256": "fb5fca5d9f04003bb6f6148691420e96d0dc669ff5b6a3fa1880c547705e1ad5",
+      "icon": "icons/local.tailsclock.png"
+    }
+  ]
+}
