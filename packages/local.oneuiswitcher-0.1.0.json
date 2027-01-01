@@ -1,0 +1,38 @@
+{
+  "id": "local.oneuiswitcher",
+  "name": "OneUI Switcher",
+  "version": "0.1.0",
+  "description": "Experimental One UI–inspired Recents with rounded previews and smaller side cards. Keeps native gestures.",
+  "section": "App Switcher",
+  "author": "Chromitsune",
+  "prefs": [
+    {
+      "key": "size",
+      "title": "Center card (%)",
+      "kind": "slider",
+      "default": 92,
+      "min": 75,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "depth",
+      "title": "Side card shrink (%)",
+      "kind": "slider",
+      "default": 9,
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "key": "radius",
+      "title": "Corner radius (pt)",
+      "kind": "slider",
+      "default": 38,
+      "min": 12,
+      "max": 64,
+      "step": 1
+    }
+  ],
+  "script": "// OneUI Switcher • SpringBoard / jinsb\n(function(){\n  const type=\"SBFluidSwitcherItemContainer\";\n  const identity=[1,0,0,1,0,0];\n  let fast=false, active=false, stop, records=[], size, depth, radius;\n  const same=(a,b)=>Array.isArray(a)&&a.length===b.length&&a.every((v,i)=>Math.abs(v-b[i])<0.0001);\n  function setting(k,d,min,max){\n    const n=pref(k);\n    return n==null||!isFinite(Number(n))?d:Math.min(max,Math.max(min,Number(n)));\n  }\n  function restore(r){\n    try{\n      if(same(r.page.transform(),r.last)) r.page.setTransform_(identity);\n      if(r.layer.cornerRadius()===r.round){\n        r.layer.setCornerRadius_(r.old);\n        r.page.setClipsToBounds_(r.clip);\n      }\n    }catch(e){log(\"OneUI cleanup\",String(e));}\n  }\n  function reset(){\n    active=false;\n    if(stop) stop();\n    stop=null;\n    records.forEach(restore);\n    records=[];\n  }\n  function refresh(){\n    if(!active) return;\n    try{\n      records.forEach(r=>r.live=false);\n      for(const card of views(type)){\n        const win=card.window();\n        if(!win||card.isHidden()) continue;\n        const page=card.call(\"_pageView\");\n        if(!page) continue;\n        const b=page.bounds(), w=win.bounds();\n        if(b[2]<100||b[3]<100||w[2]<=0) continue;\n        const p=page.convertPoint_toView_([b[0]+b[2]/2,b[1]+b[3]/2],win);\n        if(!p||!isFinite(p[0])) continue;\n        const x=(p[0]-w[0])/w[2]-.5;\n        if(Math.abs(x)>1.25) continue;\n        let r=records.find(item=>item.page.isEqual_(page));\n        const t=page.transform();\n        if(!same(t,identity)&&(!r||!same(t,r.last))) continue;\n        if(!r){\n          const layer=page.layer();\n          r={page,layer,old:layer.cornerRadius(),clip:page.clipsToBounds(),last:identity};\n          records.push(r);\n        }\n        r.live=true;\n        // Leave card positions and gestures under SpringBoard's control.\n        const factor=size-depth*Math.min(1,Math.abs(x)*1.5);\n        const s=Math.round(factor*100)/100;\n        const target=[s,0,0,s,0,0];\n        if(!same(t,target)){ page.setTransform_(target); r.last=target; }\n        const round=Math.round(radius/s);\n        if(r.round!==round){\n          page.layer().setCornerRadius_(round);\n          r.round=round;\n          page.setClipsToBounds_(true);\n        }\n      }\n      records=records.filter(r=>{if(!r.live) restore(r); return r.live;});\n      if(fast!==Boolean(records.length)){\n        fast=!fast;\n        if(stop){stop();stop=every(fast?0.12:0.5,refresh);}\n      }\n    }catch(e){log(\"OneUI Switcher\",String(e));reset();}\n  }\n  function start(on){\n    reset();\n    if(!on) return;\n    size=setting(\"size\",92,75,100)/100;\n    depth=setting(\"depth\",9,0,20)/100;\n    radius=setting(\"radius\",38,12,64);\n    active=true;\n    refresh();\n    if(active) stop=every(fast?0.12:0.5,refresh);\n  }\n  onSwitch(start);\n  onPrefs(()=>{if(active) start(true);});\n  start(true);\n})();\n"
+}

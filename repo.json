@@ -1,6 +1,6 @@
 {
   "name": "Chromitsune Tweaks",
-  "description": "Four little timekeepers.",
+  "description": "Lock Screen and App Switcher tweaks for jinsb.",
   "packages": [
     {
       "id": "local.tailsclock",
@@ -11,6 +11,15 @@
       "file": "packages/local.tailsclock-1.2.json",
       "sha256": "68d502f3ff04d8cf53e3b1b75c335c855397d25c390e4137651261426feaaab8",
       "icon": "icons/local.tailsclock.png"
+    },
+    {
+      "id": "local.oneuiswitcher",
+      "name": "OneUI Switcher",
+      "version": "0.1.0",
+      "description": "Experimental One UI–inspired Recents with rounded previews and smaller side cards. Keeps native gestures.",
+      "section": "App Switcher",
+      "file": "packages/local.oneuiswitcher-0.1.0.json",
+      "sha256": "17e92febf8fc20bb9991dd5c54a5a9ef711e90717a5362233dec124f08eaeda1"
     }
   ]
 }

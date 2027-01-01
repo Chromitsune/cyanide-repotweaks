@@ -17,6 +17,15 @@
       "description": "Four different Tails poses holding level hour and minute cards on the Lock Screen.",
       "version": "1.2",
       "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/TailsClock.js"
+    },
+    {
+      "id": "local.oneuiswitcher",
+      "name": "OneUI Switcher",
+      "version": "0.1.0",
+      "description": "Experimental One UI–inspired Recents with rounded previews and smaller side cards. Keeps native gestures.",
+      "section": "App Switcher",
+      "author": "Chromitsune",
+      "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/OneUISwitcher.js"
     }
   ]
 }
