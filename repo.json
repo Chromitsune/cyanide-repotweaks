@@ -15,11 +15,11 @@
     {
       "id": "local.oneuiswitcher",
       "name": "OneUI Switcher",
-      "version": "0.3.0",
-      "description": "Experimental portrait carousel with separate, evenly spaced previews. Native touch targets may differ.",
+      "version": "0.4.0",
+      "description": "Experimental native deck spacing and two-tap Clear All. Skips recognized jinsb cards and multi-app layouts. Requires compatible SpringBoard methods.",
       "section": "App Switcher",
-      "file": "packages/local.oneuiswitcher-0.3.0.json",
-      "sha256": "e6cb8a7b02631d4104737320623f6a36727edfc5a7d06769bc85c7454f87d834"
+      "file": "packages/local.oneuiswitcher-0.4.0.json",
+      "sha256": "400f0a41cfc05a77cd467d0f8c278843e6e4ca613831479dd1038bf2b8fe590e"
     }
   ]
 }

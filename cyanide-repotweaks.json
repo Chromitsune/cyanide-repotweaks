@@ -21,8 +21,8 @@
     {
       "id": "local.oneuiswitcher",
       "name": "OneUI Switcher",
-      "version": "0.3.0",
-      "description": "Experimental portrait carousel with separate, evenly spaced previews. Native touch targets may differ.",
+      "version": "0.4.0",
+      "description": "Experimental native deck spacing and two-tap Clear All. Skips recognized jinsb cards and multi-app layouts. Requires compatible SpringBoard methods.",
       "section": "App Switcher",
       "author": "Chromitsune",
       "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/OneUISwitcher.js"
