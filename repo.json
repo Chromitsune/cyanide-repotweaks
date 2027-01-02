@@ -15,11 +15,11 @@
     {
       "id": "local.oneuiswitcher",
       "name": "OneUI Switcher",
-      "version": "0.1.0",
-      "description": "Experimental One UI–inspired Recents with rounded previews and smaller side cards. Keeps native gestures.",
+      "version": "0.2.0",
+      "description": "Portrait Recents with rounded preview copies, inset side cards and centered icons when available. Disable 0.1.0 before updating.",
       "section": "App Switcher",
-      "file": "packages/local.oneuiswitcher-0.1.0.json",
-      "sha256": "17e92febf8fc20bb9991dd5c54a5a9ef711e90717a5362233dec124f08eaeda1"
+      "file": "packages/local.oneuiswitcher-0.2.0.json",
+      "sha256": "060b5d40a163ab98b60624c3f6653937e7a572ff145030ed10bd88dd6ad44044"
     }
   ]
 }
