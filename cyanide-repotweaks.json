@@ -21,8 +21,8 @@
     {
       "id": "local.oneuiswitcher",
       "name": "OneUI Switcher",
-      "version": "0.2.0",
-      "description": "Portrait Recents with rounded preview copies, inset side cards and centered icons when available. Disable 0.1.0 before updating.",
+      "version": "0.3.0",
+      "description": "Experimental portrait carousel with separate, evenly spaced previews. Native touch targets may differ.",
       "section": "App Switcher",
       "author": "Chromitsune",
       "scriptURL": "https://chromitsune.github.io/cyanide-repotweaks/OneUISwitcher.js"

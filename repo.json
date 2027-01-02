@@ -15,11 +15,11 @@
     {
       "id": "local.oneuiswitcher",
       "name": "OneUI Switcher",
-      "version": "0.2.0",
-      "description": "Portrait Recents with rounded preview copies, inset side cards and centered icons when available. Disable 0.1.0 before updating.",
+      "version": "0.3.0",
+      "description": "Experimental portrait carousel with separate, evenly spaced previews. Native touch targets may differ.",
       "section": "App Switcher",
-      "file": "packages/local.oneuiswitcher-0.2.0.json",
-      "sha256": "060b5d40a163ab98b60624c3f6653937e7a572ff145030ed10bd88dd6ad44044"
+      "file": "packages/local.oneuiswitcher-0.3.0.json",
+      "sha256": "e6cb8a7b02631d4104737320623f6a36727edfc5a7d06769bc85c7454f87d834"
     }
   ]
 }
